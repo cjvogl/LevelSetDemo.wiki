@@ -1,4 +1,4 @@
-Current: Matlab code to demo the level set method in 1D.
+Currently Available: Matlab code to demo the level set method in 1D.
 
 Pending: Additional code to demo the level set method in 2D.
 
